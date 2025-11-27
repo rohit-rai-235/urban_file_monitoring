@@ -1,0 +1,68 @@
+Create a application using the php,html,css,js : 
+-Create a login using - username, password and Designation. According to Designation the next page will be open.
+-there are 3 type of user with functionality and after login these type of functionality user can use.
+1.Data Entry: Add the letter or application via upload and add description of the application directly send to Director Dashboard, add ULB from List.
+2.Director Dashboard: Assign to other officers like:(Additional Director, Assistant Director, Finance officer), director can view all the file status according to ULB(Like: Almora,Dehradun,Nainital etc).    
+3.Officer Dashboard: Assign to other officer and also add status to respective file.
+
+
+
+
+dataentry / pass123 / Designation: Data Entry
+director / pass123 / Designation: Director
+officer / pass123 / Designation: Officer
+Extra assignable users: add_director, asst_director, finance (password pass123)
+
+
+
+
+
+
+
+I've created the requested PHP/HTML/CSS/JS application (SQLite-based) and packaged it as a zip.
+
+Download the project here: Download the role_app.zip
+
+Quick notes to get started
+
+Requirements: PHP 7.4+ (PDO SQLite enabled).
+
+Run with the built-in PHP server (example):
+
+Unzip role_app.zip to a folder (or run directly from the zip path).
+
+Start server: php -S localhost:8000 -t /path/to/role_app
+
+Open http://localhost:8000 in your browser.
+
+Pre-seeded users:
+
+dataentry / pass123 / Designation: Data Entry
+
+director / pass123 / Designation: Director
+
+officer / pass123 / Designation: Officer
+
+Extra assignable users: add_director, asst_director, finance (password pass123)
+
+What the app does (summary)
+
+Login form requires username, password, and designation — redirects to the correct dashboard.
+
+Data Entry: upload a file + description + select ULB (sends to Director).
+
+Director Dashboard: view all files (filter by ULB) and assign them to officers (Additional Director, Assistant Director, Finance Officer, etc.).
+
+Officer Dashboard: view assigned files, update status, reassign to others.
+
+Uses SQLite database at data/app.db. Uploaded files are saved under uploads/.
+
+If you want:
+
+I can add user management (create/delete users) or change passwords.
+
+Convert to MySQL/Postgres if you prefer, or secure file access and add better validation.
+
+Add email notifications on assignment or status updates.
+
+Tell me which enhancements you want next and I’ll modify the code.
